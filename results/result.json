@@ -1,0 +1,17 @@
+{
+ "name": "pub_sparsh",
+ "group": "PUB_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "loads, stable output (example input only)",
+ "metric": "output shape",
+ "value": null,
+ "chance": null,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.012,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 15:46",
+ "notes": "Sparsh (Higuera et al. 2024), facebook/sparsh-dino-base, loaded into a timm ViT-B/16 (6 input channels = two stacked tactile frames); licence CC-BY-NC 4.0; code https://github.com/facebookresearch/sparsh; matched keys 0.99; output (2, 768); example input only (no matching data on the server); seed 777"
+}
